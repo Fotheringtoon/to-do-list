@@ -14,6 +14,7 @@ def add_task():
     print(f"You have just added {new_task} to your list!")
     print(todo_list)
 
+# Function to complete tasks
 def complete_task():
     completed_task = input("What task would you like to complete?")
     if complete_task in todo_list:
@@ -26,6 +27,7 @@ def complete_task():
     else:
         print("That task isn't in your list.")
 
+# Function to view tasks
 def view_tasks():
     print(todo_list)
 
