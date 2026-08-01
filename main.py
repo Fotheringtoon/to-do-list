@@ -7,7 +7,8 @@ print(todo_list)
 
 # function to add tasks to list
 def add_task():
-    new_task = input("What would you like to complete?")
+    new_task = input("What would you like to complete?").lower()
+    
     with open("tasks.txt", "a") as file:
         file.write(f"{new_task}\n")
         todo_list.append(new_task)
